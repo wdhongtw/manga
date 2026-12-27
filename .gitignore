@@ -1,0 +1,5 @@
+# Go build artifacts
+/box/cbz
+*.test
+*.out
+coverage.txt
